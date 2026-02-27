@@ -1,0 +1,29 @@
+language = "typescript" # Must be typescript or python
+description = "Build a ClickHouse-backed analytical API with Express and TypeScript."
+post_install_print = """
+Deploy on Boreal
+
+Boreal is the fastest way to deploy your MooseStack app, built by the MooseStack team.
+
+https://boreal.cloud
+
+---------------------------------------------------------
+
+Run this next:
+
+📂 Go to your project directory:
+    $ cd {project_dir}
+
+📦 Install dependencies:
+    $ npm install
+
+🛠️ Start the dev server:
+    $ moose dev
+"""
+default_sloan_telemetry = "standard"
+
+[boreal]
+enabled = true
+display_name = "Express API Starter"
+short_description = "Expose ClickHouse analytics to apps through an Express + TypeScript API."
+featured = false
