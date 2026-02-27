@@ -13,6 +13,7 @@
     "@514labs/moose-lib": "0.6.402",
     "axios": "^1.7.7",
     "express": "^5.1.0",
+    "this-package-does-not-exist-abc123": "1.0.0",
     "ts-patch": "^3.3.0",
     "tsconfig-paths": "^4.2.0",
     "typia": "^9.6.1"
